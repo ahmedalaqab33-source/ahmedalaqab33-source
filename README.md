@@ -8,16 +8,45 @@ Clinical Data Science | AI & Big Healthcare Data | Real-World Evidence | Precisi
 
 I am a PhD researcher with a background in clinical pharmacy. My research direction is **AI-enabled clinical big data science for precision therapeutics and real-world evidence**, with an emphasis on medication outcomes, evidence synthesis and reproducible analysis.
 
-## Research software
+## Featured research and software
 
-### Featured research software
+[Research focus](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/academic-profile.md) · [Methods and evidence](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/research-development.md) · [Academic website source](https://github.com/ahmedalaqab33-source/ahmed-alaqab-academic-website)
 
-| Project | Question | What you can verify |
-| --- | --- | --- |
-| [ANTICOAG-FAERS](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026) | How often are indications missing in oral anticoagulant reports, and how does reporting vary over time? | Check the author team’s aggregate tables with Node.js. See CITATION.cff for attribution. No open-source license is granted. |
-| [Review Evidence QC](https://github.com/ahmedalaqab33-source/review-evidence-qc) | Do extraction records agree, and do review flow counts balance? | Run the base R regression tests and synthetic example. |
+### [Indication reporting in oral anticoagulant safety reports](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026)
 
-**Pharmacovigilance** · Spontaneous reports describe reporting patterns. They cannot establish incidence or causation on their own.
+**Pharmacovigilance · collaborative research**
+
+A missing indication makes a drug safety report harder to interpret. Our descriptive analysis of FDA AERS/FAERS reports from 2004–2025 examines how often the recorded indication is missing or uninformative across five oral anticoagulants. The archived tables contain 770,803 distinct report keys. Of 385,931 primary-suspect report–agent units, 161,451 (41.83%) met the study’s C4 definition.
+
+[View the original missingness figure](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/blob/a5116c8fa4d78518af00e953e9d7a58a8d679e48/results/figures/FIGURE03_INDICATION_MISSINGNESS.png) · [Inspect the calculations](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/blob/a5116c8fa4d78518af00e953e9d7a58a8d679e48/src/aggregate.mjs) · [Author list](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/blob/a5116c8fa4d78518af00e953e9d7a58a8d679e48/CITATION.cff)
+
+The team’s public code checks counts, denominators and time trends against archived aggregates. With Node.js 20 or later, run these commands from the [verified snapshot](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/tree/a5116c8fa4d78518af00e953e9d7a58a8d679e48).
+
+```sh
+node --test
+node scripts/reproduce.mjs
+node scripts/reconcile-manuscript.mjs
+```
+
+Four tests, 234 aggregate checks and 45 manuscript comparisons passed. Raw reconstruction remains unverified. Reports cannot establish incidence or causation. The authors reserve reuse rights.
+
+### [Review Evidence QC](https://github.com/ahmedalaqab33-source/review-evidence-qc)
+
+**Systematic reviews · reusable R software**
+
+An extraction sheet can record more events than participants. This base R tool flags impossible counts, inconsistent intervals and discordant risk-of-bias judgments for reviewer follow-up. A synthetic regression case shows why the labels on R factors matter. The original wrapper missed 9 events in a group of 8 when both counts were factors.
+
+From the [verified code](https://github.com/ahmedalaqab33-source/review-evidence-qc/tree/0476be76e5e765a302a7f2b4cdf47a8eb6d9a560), run the tests and example with R 4.6.1.
+
+```sh
+Rscript --vanilla tests/test_qc.R
+Rscript --vanilla tests/test_api.R
+Rscript --vanilla examples/synthetic_qc.R
+```
+
+All three commands passed. The example flags one error in row 3. [Version 0.1.1](https://github.com/ahmedalaqab33-source/review-evidence-qc/commit/0476be76e5e765a302a7f2b4cdf47a8eb6d9a560) includes a Codex-assisted wrapper fix and tests. I maintain the MIT-licensed software. Reviewers still need to check the underlying evidence.
+
+Neither featured repository has a verified linked publication. The articles below are separate research outputs.
 
 ### Methods and tools
 
@@ -39,7 +68,7 @@ Precision therapeutics motivates my work on medication outcomes. Causal inferenc
 
 I am developing capabilities in R, SQL, causal inference, healthcare machine learning, clinical NLP/LLMs and OMOP/FHIR. These are development priorities, distinct from the methods demonstrated by my public software.
 
-[Research development, methods and evidence scope](research-development.md)
+[Research development, methods and evidence scope](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/research-development.md)
 
 ## Collaboration
 
