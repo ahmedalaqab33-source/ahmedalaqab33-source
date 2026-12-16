@@ -4,7 +4,7 @@
 
 Clinical Data Science | AI & Big Healthcare Data | Real-World Evidence | Precision Therapeutics
 
-**[Academic profile](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/academic-profile.md)** · [ORCID](https://orcid.org/0009-0000-3586-3242) · [Google Scholar](https://scholar.google.com/citations?user=swC2GY8AAAAJ) · [LinkedIn](https://www.linkedin.com/in/ahmed-riyadh-alaqab-71377a25b/) · [ResearchGate](https://www.researchgate.net/profile/Ahmed-Alaqab-2) · [Email](mailto:ahmedalaqab33@gmail.com)
+**[Academic profile](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/academic-profile.md)** · [ORCID](https://orcid.org/0009-0000-3586-3242) · [Selected publications](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/academic-profile.md#selected-publications) · [LinkedIn](https://www.linkedin.com/in/ahmed-riyadh-alaqab-71377a25b/) · [ResearchGate](https://www.researchgate.net/profile/Ahmed-Alaqab-2) · [Email](mailto:ahmedalaqab33@gmail.com)
 
 I am a PhD researcher with a background in clinical pharmacy. My research direction is **AI-enabled clinical big data science for precision therapeutics and real-world evidence**, with an emphasis on medication outcomes, evidence synthesis and reproducible analysis.
 

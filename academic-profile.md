@@ -11,7 +11,7 @@ I am a PhD researcher with a background in clinical pharmacy. My research direct
 ## Professional profiles
 
 - [LinkedIn](https://www.linkedin.com/in/ahmed-riyadh-alaqab-71377a25b/)
-- [Google Scholar](https://scholar.google.com/citations?user=swC2GY8AAAAJ)
+- [Selected publications](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/academic-profile.md#selected-publications)
 - [ORCID: 0009-0000-3586-3242](https://orcid.org/0009-0000-3586-3242)
 - [GitHub](https://github.com/ahmedalaqab33-source)
 - [ResearchGate](https://www.researchgate.net/profile/Ahmed-Alaqab-2)
