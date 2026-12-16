@@ -10,13 +10,24 @@ I am a PhD researcher with a background in clinical pharmacy. My research direct
 
 ## Research software
 
-### [Clinical Data Analysis Pipeline](https://github.com/ahmedalaqab33-source/clinical-data-analysis-pipeline)
+### Featured research software
 
-A reproducible Python workflow for clinical-research CSV data quality checks and descriptive summaries.
+| Project | Question | What you can verify |
+| --- | --- | --- |
+| [ANTICOAG-FAERS](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026) | How often are indications missing in oral anticoagulant reports, and how does reporting vary over time? | Check the author team’s aggregate tables with Node.js. See CITATION.cff for attribution. No open-source license is granted. |
+| [Review Evidence QC](https://github.com/ahmedalaqab33-source/review-evidence-qc) | Do extraction records agree, and do review flow counts balance? | Run the base R regression tests and synthetic example. |
 
-- **Methods:** transparent preprocessing, missingness and duplicate checks, descriptive reporting.
-- **Engineering:** Python, pandas, pytest, Ruff, GitHub Actions and documented reproducibility.
-- **Scope:** descriptive research analysis; clinical application requires additional validation.
+**Pharmacovigilance** · Spontaneous reports describe reporting patterns. They cannot establish incidence or causation on their own.
+
+### Methods and tools
+
+- **Clinical big data science** · [CSV quality checks and descriptive summaries](https://github.com/ahmedalaqab33-source/clinical-data-analysis-pipeline) and [SyntheticMass engineering audit](https://github.com/ahmedalaqab33-source/rxguard-syntheticmass-engineering).
+- **Real-world evidence** · [Medication linkage and timing contracts](https://github.com/ahmedalaqab33-source/rxguard-synthetic-data-contracts) and [paired statistics in Python and R](https://github.com/ahmedalaqab33-source/rxguard-synthetic-paired-statistics) use invented examples.
+- **Clinical AI and machine learning** · [TRUST-Rx](https://github.com/ahmedalaqab33-source/trust-rx-synthetic-research) demonstrates temporal splitting and model selection with synthetic labels. Patient performance remains unverified.
+- **Systematic reviews and meta-analyses** · [Evidence extraction quality checks](https://github.com/ahmedalaqab33-source/review-evidence-qc) cover review arithmetic and concordance.
+- **Clinical research engineering** · [Auditable analysis replay](https://github.com/ahmedalaqab33-source/cguard-synthetic-research) and [offline research planning](https://github.com/ahmedalaqab33-source/clinical-ai-research-council).
+
+Precision therapeutics motivates my work on medication outcomes. Causal inference, target trial emulation and Bayesian statistics are areas for further development.
 
 ## Selected publications
 
