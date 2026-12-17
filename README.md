@@ -48,6 +48,15 @@ All three commands passed. The example flags one error in row 3. [Version 0.1.1]
 
 Neither featured repository has a verified linked publication. The articles below are separate research outputs.
 
+### Quality checks for precision dosing reviews
+
+I maintain two AI-assisted Python tools for systematic review teams. Both use invented examples and run with the Python standard library.
+
+- [Beyond Vancomycin · comparison arms](https://github.com/ahmedalaqab33-source/beyond-vancomycin-review-qc) flags shared controls and inconsistent outcome windows before pooling.
+- [Intravenous vancomycin · extraction history](https://github.com/ahmedalaqab33-source/iv-vancomycin-review-qc) identifies changes in event counts, denominators and source references between two extraction files.
+
+These tools support review decisions. They contain no study data or pooled estimates and do not reproduce the original analyses.
+
 ### Methods and tools
 
 - **Clinical big data science** · [CSV quality checks and descriptive summaries](https://github.com/ahmedalaqab33-source/clinical-data-analysis-pipeline) and [SyntheticMass engineering audit](https://github.com/ahmedalaqab33-source/rxguard-syntheticmass-engineering).
