@@ -10,6 +10,15 @@ The [Clinical Data Analysis Pipeline](https://github.com/ahmedalaqab33-source/cl
 
 Tests on controlled fixtures establish software behavior. They do not establish clinical validity, patient-outcome benefit, production readiness or experience with large EHR/claims datasets. Evidence synthesis of AI studies is distinct from training or externally validating models. AI-assisted code requires personal understanding, verification and scientific review.
 
+### Public research evidence
+
+- [RENAL-FAERS](https://github.com/ahmedalaqab33-source/RENAL_FAERS_2026): report identity policies and renal pharmacovigilance signal robustness; public synthetic and scoped downstream checks.
+- [ANTICOAG-FAERS](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026): historical aggregate reconciliation and Python/SQL synthetic execution.
+- [RxGuard](https://github.com/ahmedalaqab33-source/rxguard-syntheticmass-engineering): reproducible ingestion and engineering feasibility; no clinical AKI validation.
+- [TRUST-Rx](https://github.com/ahmedalaqab33-source/trust-rx-synthetic-research): synthetic machine-learning workflow, not patient performance.
+
+Warfarin INR Prediction and PRECISION-OAC are active research-development directions; their restricted inputs and outputs are not published here. Clinical approval and causal estimation must follow evidence and governance gates.
+
 ## Development priorities
 
 | Area | Research direction |
