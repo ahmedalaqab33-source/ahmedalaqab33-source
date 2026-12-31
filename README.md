@@ -1,6 +1,6 @@
 # Ahmed Alaqab
 
-**PhD Researcher · University of Cyberjaya, Malaysia**
+**PhD Candidate · University of Cyberjaya, Malaysia**
 
 Clinical Data Science | AI & Big Healthcare Data | Real-World Evidence | Precision Therapeutics
 
@@ -12,6 +12,14 @@ I am a PhD researcher with a background in clinical pharmacy. My research direct
 
 [Research focus](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/academic-profile.md) · [Methods and evidence](https://github.com/ahmedalaqab33-source/ahmedalaqab33-source/blob/main/research-development.md) · [Academic website source](https://github.com/ahmedalaqab33-source/ahmed-alaqab-academic-website)
 
+### [RENAL-FAERS: renal signal robustness](https://github.com/ahmedalaqab33-source/RENAL_FAERS_2026)
+
+**Pharmacovigilance · reproducible methods**
+
+Research on how report identity and deduplication choices alter renal signal detection. The public repository provides synthetic tests, reproducibility documentation and an explicitly scoped December audit. It does not distribute unpublished study results or licensed terminology; the recent audit does not establish a new upstream replay.
+
+[Research website](https://ahmedalaqab33-source.github.io/RENAL_FAERS_2026/) · [December update](https://github.com/ahmedalaqab33-source/RENAL_FAERS_2026/blob/main/docs/DECEMBER_2026_MANUSCRIPT_UPDATE.md)
+
 ### [Indication reporting in oral anticoagulant safety reports](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026)
 
 **Pharmacovigilance · collaborative research**
@@ -20,15 +28,7 @@ A missing indication makes a drug safety report harder to interpret. Our descrip
 
 [View the original missingness figure](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/blob/a5116c8fa4d78518af00e953e9d7a58a8d679e48/results/figures/FIGURE03_INDICATION_MISSINGNESS.png) · [Inspect the calculations](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/blob/a5116c8fa4d78518af00e953e9d7a58a8d679e48/src/aggregate.mjs) · [Author list](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/blob/a5116c8fa4d78518af00e953e9d7a58a8d679e48/CITATION.cff)
 
-The team’s public code checks counts, denominators and time trends against archived aggregates. With Node.js 20 or later, run these commands from the [verified snapshot](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/tree/a5116c8fa4d78518af00e953e9d7a58a8d679e48).
-
-```sh
-node --test
-node scripts/reproduce.mjs
-node scripts/reconcile-manuscript.mjs
-```
-
-Four tests, 234 aggregate checks and 45 manuscript comparisons passed. Raw reconstruction remains unverified. Reports cannot establish incidence or causation. The authors reserve reuse rights.
+The current public repository includes Python/SQL research components, synthetic demonstrations and historical aggregate verification (234 checks and 45 benchmark comparisons). The 29 December update documents 35 automated tests; these do not establish complete raw-source reconstruction or clinical validation. [Current methods](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/blob/main/docs/METHODS.md) · [Verification](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/blob/main/docs/verification.md). The authors reserve reuse rights.
 
 ### [Review Evidence QC](https://github.com/ahmedalaqab33-source/review-evidence-qc)
 
@@ -46,7 +46,7 @@ Rscript --vanilla examples/synthetic_qc.R
 
 All three commands passed. The example flags one error in row 3. [Version 0.1.1](https://github.com/ahmedalaqab33-source/review-evidence-qc/commit/0476be76e5e765a302a7f2b4cdf47a8eb6d9a560) includes a Codex-assisted wrapper fix and tests. I maintain the MIT-licensed software. Reviewers still need to check the underlying evidence.
 
-Neither featured repository has a verified linked publication. The articles below are separate research outputs.
+The featured repositories are research software; no associated journal acceptance or publication is asserted here. The publications below are separate research outputs.
 
 ### Quality checks for precision dosing reviews
 
@@ -57,6 +57,11 @@ I maintain two AI-assisted Python tools for systematic review teams. Both use in
 
 These tools support review decisions. They contain no study data or pooled estimates and do not reproduce the original analyses.
 
+### Research in development
+
+- **Warfarin INR Prediction** — availability-aware repeated-landmark prediction and outcome ascertainment. Private research materials remain restricted; no clinical deployment or external validation is claimed.
+- **PRECISION-OAC** — comparative anticoagulant outcomes and target trial emulation methodology; clinical validation and causal estimation remain subject to evidence and governance gates.
+
 ### Methods and tools
 
 - **Clinical big data science** · [CSV quality checks and descriptive summaries](https://github.com/ahmedalaqab33-source/clinical-data-analysis-pipeline) and [SyntheticMass engineering audit](https://github.com/ahmedalaqab33-source/rxguard-syntheticmass-engineering).
@@ -65,9 +70,11 @@ These tools support review decisions. They contain no study data or pooled estim
 - **Systematic reviews and meta-analyses** · [Evidence extraction quality checks](https://github.com/ahmedalaqab33-source/review-evidence-qc) cover review arithmetic and concordance.
 - **Clinical research engineering** · [Auditable analysis replay](https://github.com/ahmedalaqab33-source/cguard-synthetic-research) and [offline research planning](https://github.com/ahmedalaqab33-source/clinical-ai-research-council).
 
-Precision therapeutics motivates my work on medication outcomes. Causal inference, target trial emulation and Bayesian statistics are areas for further development.
+Precision therapeutics motivates my work on medication outcomes. Causal inference and target trial emulation are active methodological development areas; Bayesian statistics remains a further development priority.
 
 ## Selected publications
+
+- **Model-informed precision dosing:** [Model-informed and data-driven precision dosing for high-risk medications: a systematic review of PK/PD, clinical, and implementation outcomes](https://doi.org/10.1186/s40360-026-01300-2). BMC Pharmacology and Toxicology, 9 December 2026.
 
 - **AI and precision dosing:** [Systematic review of narrow therapeutic index drugs](https://doi.org/10.1186/s12911-026-03769-7). BMC Medical Informatics and Decision Making, 2026.
 - **Medication outcomes:** [Adherence and persistence after switching from vitamin K antagonists to DOACs](https://doi.org/10.1186/s12872-026-06398-0). BMC Cardiovascular Disorders, 2026.
